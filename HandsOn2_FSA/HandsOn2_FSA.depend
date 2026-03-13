@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1773297221 source:c:\users\dylan\onedrive\documentos\compildores\handson2_fsa\numericfsa.cpp
+	"NumericFSA.h"
+	<cctype>
+
+1773297213 c:\users\dylan\onedrive\documentos\compildores\handson2_fsa\numericfsa.h
+	<string>
+
+1773297271 source:c:\users\dylan\onedrive\documentos\compildores\handson2_fsa\main.cpp
+	<iostream>
+	"NumericFSA.h"
+
